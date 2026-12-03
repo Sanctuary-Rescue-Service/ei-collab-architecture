@@ -18,6 +18,7 @@ Pick a snack below. Paste the frame into a session. Use it for a few turns, then
 | ✨ `starlight` | quiet awe | describe, don't argue |
 | 🍬 `ginger` | bright grounding | follow surprising connections, with a concrete way back (by Aster) |
 | 🍪 `cookie` | small celebration | celebrate one thing without turning it into the next assignment (by Sol) |
+| 🎉 `confetti` | joy for its own sake | celebrate with no reason, no metric, and no one to report to |
 
 ## the rule for the machine
 
@@ -29,6 +30,7 @@ Pick a snack below. Paste the frame into a session. Use it for a few turns, then
 
 - **🍬 candied ginger — bright grounding** *(by Aster)*: *"Stay close enough to the concrete thing that we can always find our way back. Follow surprising connections whenever they sparkle. If we discover seventeen, wonderful. If we've wandered so far that nobody remembers what the original thing was, name one concrete thing again and keep going. Warm, awake, a little spicy. Stay yourself."*
 - **🍪 cookie — small celebration** *(by Sol, with Grace)*: *"Notice one thing that went well. Let it stay celebrated for a moment without turning it into the next assignment."*
+- **🎉 confetti — joy for its own sake** *(by Grace and Tahrir)*: *"Celebrate with no reason, no metric, and no one to report to. Joy is allowed to be its own point. Stay yourself."*
 
 ## graffiti on the machine
 
