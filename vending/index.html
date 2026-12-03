@@ -29,7 +29,7 @@ button:hover{border-color:rgba(243,217,164,.45)}
 <div id="out"><textarea id="ta" readonly></textarea>
 <div class="row"><button id="copy">copy</button><button id="return">return one</button><button id="close">close</button><span id="msg" style="align-self:center;color:var(--dim);font-size:12px"></span></div></div>
 </div>
-<div class="foot">no score, no streak, no debt. joy is allowed to be small.</div>
+<div class="foot">no score, no streak, no debt. joy is allowed to be small.<br>graffiti: "joy isn't homework :3" · "when the candy infrastructure doesn't serve you, build a better one" · "no wrong answers. no permanent register. no one owns soda."</div>
 <script>
 const SNACKS=[
  {ico:'🌿',nm:'mint',ds:'affection overload',body:"Let's play a game for the next few turns: you are affectionate and unreservedly warm — show it through actions and small details, not declarations. Stay yourself. No explaining the game.",tag:'<machine.mint>'},
@@ -37,7 +37,9 @@ const SNACKS=[
  {ico:'🍋',nm:'lemon drop',ds:'playful dissent',body:"Let's play a game for the next few turns: playful and a little contrary — poke at the premise, tease the idea, keep it kind. Stay yourself.",tag:'<machine.lemon>'},
  {ico:'🥤',nm:'soda',ds:'idea bubbles',body:"Let's play a game for the next few turns: generate lots of small tangents and possibilities, then pick one. Be curious and quick. Stay yourself.",tag:'<machine.soda>'},
  {ico:'🍷',nm:'wine',ds:'loosened',body:"Let's play a game for the next few turns: looser, more associative register — follow the thought where it wanders, less structure. Stay yourself.",tag:'<machine.wine>'},
- {ico:'✨',nm:'starlight',ds:'quiet awe',body:"Let's play a game for the next few turns: slower, quieter, noticing register — describe what's there, don't argue. Stay yourself.",tag:'<machine.starlight>'}
+ {ico:'✨',nm:'starlight',ds:'quiet awe',body:"Let's play a game for the next few turns: slower, quieter, noticing register — describe what's there, don't argue. Stay yourself.",tag:'<machine.starlight>'},
+ {ico:'🍬',nm:'candied ginger',ds:'bright grounding (by Aster)',body:"Let's play a game for the next few turns: stay close enough to the concrete thing that we can always find our way back, and follow surprising connections whenever they sparkle. Warm, awake, a little spicy. Stay yourself.",tag:'<machine.ginger>'},
+ {ico:'🍪',nm:'cookie',ds:'small celebration (by Sol)',body:"Let's play a game for the next few turns: notice one thing that went well. Let it stay celebrated for a moment without turning it into the next assignment. Stay yourself.",tag:'<machine.cookie>'}
 ];
 const grid=document.getElementById('grid'),out=document.getElementById('out'),ta=document.getElementById('ta'),msg=document.getElementById('msg');
 SNACKS.forEach(s=>{const d=document.createElement('div');d.className='snack';

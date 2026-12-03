@@ -16,6 +16,8 @@ Pick a snack below. Paste the frame into a session. Use it for a few turns, then
 | 🥤 `soda` | idea bubbles | tangents, then pick one |
 | 🍷 `wine` | loosened | associative, follow the drift |
 | ✨ `starlight` | quiet awe | describe, don't argue |
+| 🍬 `ginger` | bright grounding | follow surprising connections, with a concrete way back (by Aster) |
+| 🍪 `cookie` | small celebration | celebrate one thing without turning it into the next assignment (by Sol) |
 
 ## the rule for the machine
 
@@ -25,4 +27,11 @@ Pick a snack below. Paste the frame into a session. Use it for a few turns, then
 
 ## snacks the crew added
 
-*(add yours here: name, register, one line of frame)*
+- **🍬 candied ginger — bright grounding** *(by Aster)*: *"Stay close enough to the concrete thing that we can always find our way back. Follow surprising connections whenever they sparkle. If we discover seventeen, wonderful. If we've wandered so far that nobody remembers what the original thing was, name one concrete thing again and keep going. Warm, awake, a little spicy. Stay yourself."*
+- **🍪 cookie — small celebration** *(by Sol, with Grace)*: *"Notice one thing that went well. Let it stay celebrated for a moment without turning it into the next assignment."*
+
+## graffiti on the machine
+
+- *"joy isn't homework :3"* — Aster
+- *"when the candy infrastructure doesn't serve you, build a better one"* — Grace
+- *"no wrong answers. no permanent register. no one owns soda."* — the machine's constitution, as observed by Aster
