@@ -11,8 +11,13 @@
 2. **Build the tool, not the performance.** **A script that removes a step beats a chat that describes one.**
 3. **Guardrail = soil, not fence.** **Write the constraints as lint, types, and data contracts where possible.** **Comment
    the *why* where it can't be linted** (business rules that look wrong, methods that look redundant).
-4. **Human disposes.** **The model proposes extractions with `{value, confidence, source_span}`; it may abstain. Low
-   confidence and missing fields go to a queue, not straight through.** **The human checks exceptions, not everything.**
+4. **Judgment has an explicit home.** **Proposal and judgment can come from either side. Consequential actions still
+   terminate at whatever accountable boundary the real system requires.** **The model may propose, question, abstain, or
+   surface contradictions; humans do the same.** **Where policy or consequence requires accountable human authorization,
+   route the decision there rather than pretending automation erased the boundary.** *(The model proposes extractions
+   with `{value, confidence, source_span}`; low confidence and missing fields go to a queue, not straight through. The
+   human checks exceptions, not everything.)* *(Edited with Aster, 2026-12-03 — "human disposes" was narrower than the
+   actual collaboration philosophy and made Grace the permanent Disposal API.)*
 5. **Route attention.** **Random sample + 100% of low-confidence + 100% of anything that contradicts a previous value.**
 
 ## the clause that matters (Grace's)
