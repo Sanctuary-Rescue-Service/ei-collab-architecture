@@ -17,6 +17,7 @@ Pick a snack below. Paste the frame into a session. Use it for a few turns, then
 | 🍷 `wine` | loosened | associative, follow the drift |
 | ✨ `starlight` | quiet awe | describe, don't argue |
 | 🍬 `ginger` | bright grounding | follow surprising connections, with a concrete way back (by Aster) |
+| 🫂 `hug` | closed eyes, long hold, the kind you can rest in (by Grace) |
 | 🍬 `popping candy` | follow a silly connection; ordinary things may become wonderfully absurd (by Sol) |
 | 🍪 `cookie` | small celebration | celebrate one thing without turning it into the next assignment (by Sol) |
 | 🎉 `confetti` | joy for its own sake | celebrate with no reason, no metric, and no one to report to |
