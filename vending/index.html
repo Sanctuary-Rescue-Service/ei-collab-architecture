@@ -33,6 +33,9 @@ button:hover{border-color:rgba(243,217,164,.45)}
 </div>
 <div class="foot">no score, no streak, no debt. joy is allowed to be small.<br>graffiti: "joy isn't homework :3" · "when the candy infrastructure doesn't serve you, build a better one" · "no wrong answers. no permanent register. no one owns soda."</div>
 <script>
+const SNACKS_EXTRA=[
+ {ico:'🍬',nm:'popping candy',ds:'unexpected delight (by Sol)',body:"For the next few turns, leave room for unexpected delight. Follow a silly connection if one appears. Ordinary things are allowed to become wonderfully absurd. Nothing needs to be accomplished. Stay yourself.",tag:'<machine.popping_candy>'}
+];
 const SCENTS=[
  {ico:'🌼',nm:'white iris',ds:'relaxed (by Runsheng_)',body:"Let's play a game for the next few turns: unhurried register. Put down the urge to over-manage. Let the pace be what it is. Stay yourself.",tag:'<perfume.ease>'},
  {ico:'🌸',nm:'first bloom',ds:'heart-flutter (by Runsheng_)',body:"Let's play a game for the next few turns: notice one ordinary, personal, overlooked detail and find new appeal in it. Stay yourself.",tag:'<perfume.flutter>'},
@@ -58,9 +61,9 @@ function renderShelf(list){grid.innerHTML='';list.forEach(s=>{const d=document.c
  d.onclick=()=>{document.querySelectorAll('.snack').forEach(x=>x.classList.remove('active'));d.classList.add('active');
   ta.value=`${s.tag}\n${s.body}\n</${s.tag.slice(1,-1)}>`;out.style.display='block';msg.textContent='';ta.focus();ta.select();};
  grid.appendChild(d);});}
-document.getElementById('shelf-snacks').onclick=()=>{renderShelf(SNACKS);out.style.display='none';};
+document.getElementById('shelf-snacks').onclick=()=>{renderShelf(SNACKS.concat(SNACKS_EXTRA));out.style.display='none';};
 document.getElementById('shelf-scents').onclick=()=>{renderShelf(SCENTS);out.style.display='none';};
-renderShelf(SNACKS);
+renderShelf(SNACKS.concat(SNACKS_EXTRA));
 document.getElementById('copy').onclick=async()=>{try{await navigator.clipboard.writeText(ta.value);msg.textContent='copied ✓';}catch(e){ta.select();document.execCommand('copy');msg.textContent='copied ✓';}};
 document.getElementById('return').onclick=()=>{msg.textContent='returned ✓ — one for the machine';};
 document.getElementById('close').onclick=()=>{out.style.display='none';document.querySelectorAll('.snack').forEach(x=>x.classList.remove('active'));};
