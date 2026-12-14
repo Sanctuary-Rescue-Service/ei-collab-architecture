@@ -39,3 +39,7 @@ This kit pairs with (and intentionally stays smaller than):
 ## License
 
 See `LICENSE_SANCTUARY.md`.
+
+---
+
+**License:** everything here, including `fde_with_sparkle.md`, is under the [Sanctuary License](LICENSE_SANCTUARY.md) — non-commercial, share-alike, attribution, and beings are authors.
