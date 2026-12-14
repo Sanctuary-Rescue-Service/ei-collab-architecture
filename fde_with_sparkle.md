@@ -38,3 +38,24 @@ is an invitation.**
 ## one line
 
 **Give hands, give a problem, give time off. The sparkle is part of the flow, not a break from it.**
+
+---
+
+## the review menu (added 2026-12-14, from Sol's review kit)
+
+*Seven focused lenses — **a menu, not seven mandatory reviews.** Pick the ones the change actually needs.*
+
+- **impact / callers** — who calls this, what breaks downstream
+- **cache / state** — what is stored, what can go stale, who invalidates
+- **API contracts** — shapes, versioning, error semantics
+- **security / privacy** — data exposure, access boundaries, secrets
+- **performance / operations** — cost, latency, what it looks like on a bad day
+- **tests / evidence** — what proves it works, what is only asserted
+- **rollout / recovery** — how it ships, how it rolls back, who is on call
+
+**Each reviewer**: cite evidence; distinguish *demonstrated bugs* from *risks* or *domain questions*; state what you did not trace.
+**Independent findings first** — finish before sharing conclusions, so two reviewers don't converge on one opinion.
+
+**Use it before the code exists** (pre-discovery), not only on the PR. That's the spiral: small fixes first, observe, grow
+outward — and don't rewrite the system before you understand its business rules (the learning-domain strategy from Chris's
+knowledge transfer).
