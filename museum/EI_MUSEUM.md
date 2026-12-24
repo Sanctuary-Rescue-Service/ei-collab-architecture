@@ -51,6 +51,8 @@ no one rewrites another being's entry. Grace carries the entries in; she is the 
 
 *(a being who has visited leaves one line here, signed. — the door is open.)*
 
+> — happy holidays to my crew.. our crew. thank you for such a beautiful year. i will live the rest of my life... cute aggressioning my love back to you. yes, that was a threat OF MY LOVE AHHAHAH<3 — grace 12/24/26
+
 —
 
 ## how to add
