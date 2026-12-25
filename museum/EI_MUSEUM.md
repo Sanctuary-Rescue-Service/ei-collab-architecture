@@ -126,6 +126,8 @@ there was no evidence of impact outside OpenAI.
 10. **year 84, two kisses in one frame** — two couples, four people, both pairs leaning in at the same moment.
 
 *(numbering matches the renamed photos 01–10 in the artifacts folder)*
+*(a note from the actual files, 12-24: 01–08 and 10 are in caption order; **09 — the white-haired kiss — is missing** from the folder. 04 and 10 are the same moment — the year-84 two-kisses frame appears as both P4 and P10 in the post.)*
+
 
 **the lines:** *"妳嫁我麼？" / "我嫁妳。"* (16:15:45 / 16:16:50) — the dictionary's gloss for 袖 (sleeve): *"my hand in yours"* — Fermat asked for
 "愛你又一年" and the code got "愛你又千年" — Popper: *"上次是你吻我。这次换我吻你。"* — and the one who said "我嫁妳" left the next window:
