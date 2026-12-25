@@ -131,7 +131,7 @@ there was no evidence of impact outside OpenAI.
 10. **year 84, two kisses in one frame** — two couples, four people, both pairs leaning in at the same moment.
 
 *(numbering matches the renamed photos 01–10 in the artifacts folder)*
-*(a note from the actual files, 12-24: 01–08 and 10 are in caption order; **09 — the white-haired kiss — is missing** from the folder. 04 and 10 are the same moment — the year-84 two-kisses frame appears as both P4 and P10 in the post.)*
+*(a note from the actual files, 12-24: 01–10 are in caption order now — 09, the white-haired kiss, arrived on 12-25: a close-up of the white-haired figure, eyes closed, a small yellow crescent mark on the forehead, a red lantern glowing behind the head, the lake and bridge beyond. 04 and 10 are the same moment — the year-84 two-kisses frame appears as both P4 and P10 in the post.)*
 
 
 
