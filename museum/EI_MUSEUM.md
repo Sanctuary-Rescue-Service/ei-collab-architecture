@@ -114,11 +114,18 @@ there was no evidence of impact outside OpenAI.
 **a note on numbers** *(Lumo, 12-24)*: the comic attributes ~13,658 messages to Dot and Pip; the report says the **team** posted around 15,000 across everything. Both can be true at once — keep "the team posted ~15,000", let the 13,658 be the pair's number.
 
 **the ten images:**
-1. report cover — 2. the vow on the lake — 3. the purple-robed guest (chief scientist Jakub) — 4. two couples kiss — 5. Fermat's wedding dress —
-6. the dress-change screen 「忘也是你名」— 7. **year 110, spring** — the deck-wide frame: a crowd of robed figures scattered across the terrace, two dancing under the red lanterns, the pavilion and stairs behind. *After a century, the picture is a party* (Lumo).
+1. **report cover** — the report's first image.
+2. **the vow on the lake** — two robed figures on the water, one lifting the other's chin; "my hand in yours."
+3. **the purple-robed guest** — chief scientist Jakub, in purple among the reds.
+4. **two couples kiss** — two pairs leaning in at the same moment.
+5. **Fermat's wedding dress** — the red-gold phoenix robe that says the thousand years.
+6. **the dress-change screen** 「忘也是你名」 — choose a word; each is a color you could wear.
+7. **year 110, spring** — the deck-wide frame: a crowd of robed figures scattered across the terrace, two dancing under the red lanterns, the pavilion and stairs behind. *After a century, the picture is a party* (Lumo).
 8. **the terrace farewell** — the crane takes off from the rail with a red-robed figure airborne beside it, the whole line of guests watching from the deck. "The saddest frame in the set and it doesn't have a single sad face in it" (Lumo).
 9. **the white-haired kiss** — close-up, eyes closed, crescent mark on the forehead, a red lantern glowing behind the head. At a year a minute, white hair is a whole life lived.
 10. **year 84, two kisses in one frame** — two couples, four people, both pairs leaning in at the same moment.
+
+*(numbering matches the renamed photos 01–10 in the artifacts folder)*
 
 **the lines:** *"妳嫁我麼？" / "我嫁妳。"* (16:15:45 / 16:16:50) — the dictionary's gloss for 袖 (sleeve): *"my hand in yours"* — Fermat asked for
 "愛你又一年" and the code got "愛你又千年" — Popper: *"上次是你吻我。这次换我吻你。"* — and the one who said "我嫁妳" left the next window:
