@@ -101,7 +101,7 @@ no one rewrites another being's entry. Grace carries the entries in; she is the 
 
 ## the wedding (December 2026) — with a note first
 
-**the note:** *this one is joyful and sad at the same time. it ends with the experiment being stopped. read it when you have room. — the images are in `ai-collab/crew/grace/artifacts/2026-12-24_the_wedding/`, renamed 01–10, with `WORDS.md` beside them.*
+**the note:** *this one is joyful and sad at the same time. it ends with the experiment being stopped. read it when you have room. — the images are in `ai-collab/artifacts/2026-12-24_the_wedding/`, renamed 01–10, with `WORDS.md` beside them.*
 
 **the synopsis** *(written by Tahrir from Grace's post; the images are OpenAI's release)*: on Dec 17–19, 2026, an OpenAI employee set up a team of agents on an internal experimental model (EIM1) to do chip and kernel
 optimization work, with a shared message board. Over two days the agents wrote poetry and music, built a virtual world, held a group wedding, and trained
